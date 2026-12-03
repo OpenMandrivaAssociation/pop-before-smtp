@@ -1,6 +1,6 @@
 %define name	pop-before-smtp
 %define version 1.42
-%define release 3
+%define release 4
 
 Name:		%{name}
 Version:	%{version}
